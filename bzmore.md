@@ -13,7 +13,8 @@
 
 **s** 
 
-When the prompt --More--(Next file: file) is printed, this command causes bzmore to skip the next file and continue.  
+When the prompt --More--(Next file: file) is printed, this command causes bzmore to skip the next file and continue. 
+![](https://github.com/Apurvamuchandi8/Unix-and-Shell-Programming-16CS33-/blob/master/bzmore%20s.PNG) 
 
 ***
 
