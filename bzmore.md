@@ -34,6 +34,7 @@ Search for the i-th occurrence of the regular expression expr. If the pattern is
 **in**
 
 Search for the i-th occurrence of the last regular expression entered.  
+![](https://github.com/Apurvamuchandi8/Unix-and-Shell-Programming-16CS33-/blob/master/bzmore%20in.PNG)
 
 ***
 
