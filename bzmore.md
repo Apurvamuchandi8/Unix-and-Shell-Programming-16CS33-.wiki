@@ -41,3 +41,4 @@ Search for the i-th occurrence of the last regular expression entered.
 **:q or :Q** 
 
 Quit reading the current file; Go on to the next (if any) (same as q or Q).
+![](https://github.com/Apurvamuchandi8/Unix-and-Shell-Programming-16CS33-/blob/master/bzmore%20q.PNG)
