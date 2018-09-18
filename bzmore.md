@@ -27,6 +27,7 @@ Display the current line number.
 **i/expr**
 
 Search for the i-th occurrence of the regular expression expr. If the pattern is not found, bzmore goes on to the next file (if any). Otherwise, a screenful is displayed, starting two lines before the place where the expression was found. The user's erase and kill characters may be used to edit the regular expression. Erasing back past the first column cancels the search command.  
+![](https://github.com/Apurvamuchandi8/Unix-and-Shell-Programming-16CS33-/blob/master/bzmore%20i.PNG)
 
 ***
 
